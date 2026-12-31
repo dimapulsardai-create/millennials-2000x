@@ -100,7 +100,7 @@ img{max-width:100%;}
 .logo-text{
   font-family:var(--font-display);
   font-weight:700;
-  font-size:16px;
+  font-size:15px;
   letter-spacing:-.01em;
 }
 .logo-x{
@@ -116,11 +116,11 @@ img{max-width:100%;}
   gap:2px;
 }
 .main-nav a{
-  padding:8px 11px;
+  padding:8px 9px;
   border-radius:10px;
   color:var(--muted);
   text-decoration:none;
-  font-size:13.5px;
+  font-size:13px;
   font-weight:600;
   transition:color .2s, background .2s;
   white-space:nowrap;
@@ -141,7 +141,7 @@ img{max-width:100%;}
   font-size:19px;
   cursor:pointer;
 }
-@media (max-width:1140px){
+@media (max-width:1220px){
   .burger{display:block;}
   .main-nav{
     display:none;
@@ -155,6 +155,8 @@ img{max-width:100%;}
     background:#0d0b1e;
     border-bottom:1px solid var(--border);
     box-shadow:0 24px 40px -20px rgba(0,0,0,.6);
+    max-height:calc(100vh - 68px);
+    overflow-y:auto;
   }
   .main-nav.open{display:flex;}
   .main-nav a{padding:12px 14px;font-size:15px;}
@@ -751,6 +753,72 @@ img{max-width:100%;}
 .spec-table tr:last-child td{border-bottom:none;}
 .spec-table td{color:var(--muted);}
 .spec-table td:first-child{color:var(--text);font-weight:600;white-space:nowrap;}
+
+/* ---------- Тест ---------- */
+.quiz-form{display:flex;flex-direction:column;gap:16px;}
+.quiz-question h3{
+  font-family:var(--font-display);
+  font-size:1.02rem;
+  margin:0 0 14px;
+  line-height:1.35;
+  font-weight:700;
+}
+.quiz-options{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:10px;
+}
+.quiz-options label{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:11px 14px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.03);
+  cursor:pointer;
+  font-size:.92rem;
+  color:var(--muted);
+  transition:border-color .2s, background .2s, color .2s;
+}
+.quiz-options label:hover{border-color:rgba(0,229,255,.5);color:var(--text);}
+.quiz-options input{
+  accent-color:var(--cyan);
+  width:16px;height:16px;
+  flex-shrink:0;
+}
+.quiz-options label:has(input:checked){
+  border-color:var(--cyan);
+  background:rgba(0,229,255,.1);
+  color:var(--text);
+}
+.quiz-actions{margin-top:8px;}
+.quiz-result{
+  display:none;
+  margin-top:22px;
+  padding:28px 24px;
+  border-radius:var(--radius);
+  border:1px solid rgba(0,229,255,.35);
+  background:linear-gradient(160deg,var(--card),var(--card-2));
+  text-align:center;
+}
+.quiz-result.show{display:block;}
+.quiz-result.warn{border-color:rgba(255,217,61,.55);}
+.quiz-result h3{
+  font-family:var(--font-display);
+  font-size:1.45rem;
+  margin:10px 0 10px;
+}
+.quiz-result p{
+  color:var(--muted);
+  max-width:56ch;
+  margin:0 auto 18px;
+}
+.quiz-score{
+  font-family:var(--font-pixel);
+  font-size:16px;
+  color:var(--cyan);
+}
 
 /* ---------- Подвал ---------- */
 .site-footer{

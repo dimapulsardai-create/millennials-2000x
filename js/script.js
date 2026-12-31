@@ -152,4 +152,59 @@
     }, 4000);
     render();
   }
+
+  /* ---------- Тест «Насколько ты миллениал?» ---------- */
+  var quizForm = document.getElementById('quizForm');
+  if (quizForm) {
+    var quizResult = document.getElementById('quizResult');
+    var totalQuestions = 10;
+    quizForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var score = 0;
+      var answered = 0;
+      for (var i = 1; i <= totalQuestions; i++) {
+        var checked = quizForm.querySelector('input[name="q' + i + '"]:checked');
+        if (checked) {
+          answered++;
+          score += parseInt(checked.value, 10);
+        }
+      }
+      if (answered < totalQuestions) {
+        quizResult.className = 'quiz-result show warn';
+        quizResult.innerHTML = '<strong>Ответь на все вопросы!</strong><br>Осталось вопросов: ' + (totalQuestions - answered) + '.';
+        quizResult.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+      var title, text;
+      if (score >= 17) {
+        title = '🏆 Хранитель эпохи!';
+        text = 'Ты не просто миллениал — ты живой архив 2000-х. Аська, болванки, «Змейка» и «Южный парк» — всё это твоё. Ты помнишь мир до смартфонов и можешь рассказать о нём другим.';
+      } else if (score >= 12) {
+        title = '📼 Настоящий миллениал!';
+        text = 'Ты застал всё главное: кнопочные телефоны, диалап, CD с музыкой и первые соцсети. Эпоха 2000-х — твоя родная.';
+      } else if (score >= 7) {
+        title = '🕹 Миллениал наполовину';
+        text = 'Что-то прошло мимо, но эпоха тебе знакома: ты слышал про аську, «Змейку» и PlayStation 2. Есть куда копать — загляни в наши разделы!';
+      } else {
+        title = '🌱 Другое поколение';
+        text = 'Ты вырос уже в цифровом мире нового века. Но эпоха 2000-х — это интересно: загляни в раздел «2000 год» и узнай, каким было детство миллениалов.';
+      }
+      quizResult.className = 'quiz-result show';
+      quizResult.innerHTML =
+        '<div class="quiz-score">' + score + ' из 20</div>' +
+        '<h3>' + title + '</h3>' +
+        '<p>' + text + '</p>' +
+        '<button type="button" class="btn btn-ghost" id="quizReset">Пройти ещё раз</button>';
+      quizResult.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var resetBtn = document.getElementById('quizReset');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          quizForm.reset();
+          quizResult.className = 'quiz-result';
+          quizResult.innerHTML = '';
+          quizForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+    });
+  }
 })();
