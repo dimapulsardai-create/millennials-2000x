@@ -1,0 +1,138 @@
+﻿[
+    {
+        "key":  "xbox",
+        "file":  "xbox.png",
+        "title":  "File:Xbox-Console-wDuke-L.png",
+        "artist":  "Remove white background. Original by Evan-Amos.",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png"
+    },
+    {
+        "key":  "gamecube",
+        "file":  "gamecube.png",
+        "title":  "File:GameCube-Console-Set.png",
+        "artist":  "Evan-Amos",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png"
+    },
+    {
+        "key":  "dreamcast",
+        "file":  "dreamcast.png",
+        "title":  "File:Dreamcast-Console-Set.png",
+        "artist":  "Evan-Amos",
+        "license":  "CC BY-SA 3.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png"
+    },
+    {
+        "key":  "nes",
+        "file":  "nes.jpg",
+        "title":  "File:NES-Console-Set.jpg",
+        "artist":  "Evan-Amos",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg"
+    },
+    {
+        "key":  "sega-genesis",
+        "file":  "sega-genesis.jpg",
+        "title":  "File:Sega-Genesis-Mk2-6button.jpg",
+        "artist":  "Evan-Amos",
+        "license":  "CC BY-SA 3.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Mk2-6button.jpg"
+    },
+    {
+        "key":  "gameboy",
+        "file":  "gameboy.jpg",
+        "title":  "File:Game-Boy-Original.jpg",
+        "artist":  "Evan-Amos",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:Game-Boy-Original.jpg"
+    },
+    {
+        "key":  "gba",
+        "file":  "gba.jpg",
+        "title":  "File:Game-Boy-Advance-SP-Mk1-Blue.jpg",
+        "artist":  "Evan-Amos",
+        "license":  "CC BY-SA 3.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Game-Boy-Advance-SP-Mk1-Blue.jpg"
+    },
+    {
+        "key":  "nintendo-ds",
+        "file":  "nintendo-ds.jpg",
+        "title":  "File:Nintendo-DS-Fat-Blue.jpg",
+        "artist":  "Evan-Amos",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.jpg"
+    },
+    {
+        "key":  "psp",
+        "file":  "psp.png",
+        "title":  "File:PSP-1000.png",
+        "artist":  "Psp-1000.jpg: Evan-Amos\nderivative work: Alphathon™ (talk)",
+        "license":  "CC BY-SA 3.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:PSP-1000.png"
+    },
+    {
+        "key":  "wii",
+        "file":  "wii.png",
+        "title":  "File:Wii-Console.png",
+        "artist":  "Evan-Amos",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:Wii-Console.png"
+    },
+    {
+        "key":  "desktop-pc",
+        "file":  "desktop-pc.jpg",
+        "title":  "File:Desktop personal computer.jpg",
+        "artist":  "Jeremy Banks",
+        "license":  "CC BY 2.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Desktop_personal_computer.jpg"
+    },
+    {
+        "key":  "modem",
+        "file":  "modem.jpg",
+        "title":  "File:Dr. Neuhaus, Smarty 28.8 TI-8923.jpg",
+        "artist":  "Raimond Spekking",
+        "license":  "CC BY-SA 4.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Dr._Neuhaus,_Smarty_28.8_TI-8923.jpg"
+    },
+    {
+        "key":  "crt-tv",
+        "file":  "crt-tv.jpg",
+        "title":  "File:Crt14.jpg",
+        "artist":  "Blue tooth7",
+        "license":  "CC BY-SA 3.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Crt14.jpg"
+    },
+    {
+        "key":  "linkin-park",
+        "file":  "linkin-park.jpg",
+        "title":  "File:LinkinParkBerlin2010.jpg",
+        "artist":  "Chiragddude at English Wikipedia",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:LinkinParkBerlin2010.jpg"
+    },
+    {
+        "key":  "tatu",
+        "file":  "tatu.jpg",
+        "title":  "File:TatuGroupPhoto.jpg",
+        "artist":  "NatureBoyMD",
+        "license":  "Public domain",
+        "page":  "https://commons.wikimedia.org/wiki/File:TatuGroupPhoto.jpg"
+    },
+    {
+        "key":  "cinema",
+        "file":  "cinema.jpg",
+        "title":  "File:Cinema hall.jpg",
+        "artist":  "Pathivara Cine Plaza",
+        "license":  "CC BY-SA 4.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Cinema_hall.jpg"
+    },
+    {
+        "key":  "popcorn",
+        "file":  "popcorn.jpg",
+        "title":  "File:Popcorn.jpg",
+        "artist":  "No machine-readable author provided. Logicaldisaster~commonswiki assumed (based on copyright claims).",
+        "license":  "CC BY-SA 3.0",
+        "page":  "https://commons.wikimedia.org/wiki/File:Popcorn.jpg"
+    }
+]

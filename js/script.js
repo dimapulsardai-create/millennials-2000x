@@ -207,4 +207,11 @@
       }
     });
   }
+
+  /* ---------- Если картинка не загрузилась — прячем её ---------- */
+  document.querySelectorAll('img').forEach(function (img) {
+    img.addEventListener('error', function () {
+      img.style.display = 'none';
+    });
+  });
 })();
