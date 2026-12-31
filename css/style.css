@@ -720,6 +720,38 @@ img{max-width:100%;}
 .tama-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;}
 .tama-buttons .btn{padding:10px 16px;font-size:14px;}
 
+/* ---------- Таблицы ---------- */
+.table-wrap{
+  overflow-x:auto;
+  border:1px solid var(--border);
+  border-radius:14px;
+  background:rgba(13,11,30,.55);
+}
+.spec-table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:.92rem;
+  min-width:560px;
+}
+.spec-table th,.spec-table td{
+  padding:12px 16px;
+  text-align:left;
+  border-bottom:1px solid var(--border);
+  vertical-align:top;
+}
+.spec-table th{
+  font-family:var(--font-display);
+  font-size:.76rem;
+  color:var(--cyan);
+  text-transform:uppercase;
+  letter-spacing:.07em;
+  background:rgba(255,255,255,.03);
+  white-space:nowrap;
+}
+.spec-table tr:last-child td{border-bottom:none;}
+.spec-table td{color:var(--muted);}
+.spec-table td:first-child{color:var(--text);font-weight:600;white-space:nowrap;}
+
 /* ---------- Подвал ---------- */
 .site-footer{
   border-top:1px solid var(--border);
